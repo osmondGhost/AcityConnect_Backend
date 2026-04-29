@@ -43,6 +43,8 @@ npm install
   DB_PASSWORD=your_password
   JWT_SECRET=your_secret_key
   ```
+  admin_login= admin@gmail.com
+  admin_Password=admin@1234
 
 ### 3. Initialize Database
 ```bash
